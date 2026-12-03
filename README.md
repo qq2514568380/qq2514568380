@@ -43,12 +43,14 @@ Alongside my professional work I design, build, and ship my own products. I like
 
 I contribute bug fixes, integrations, and developer tooling improvements to open-source projects. Each link below points to the actual pull request.
 
-**16 merged pull requests across 10 projects**, plus a cherry-picked contribution to Graphify.
+**18 merged pull requests across 12 projects**, plus a cherry-picked contribution to Graphify.
 
 **Merged contributions**
 
 | Project | Contribution | Pull request |
 | :-- | :-- | :-- |
+| [Logisim-evolution](https://github.com/logisim-evolution/logisim-evolution) | Preserve the geometry of non-circular arcs in SVG exports by using the ellipse rotation | [#3260](https://github.com/logisim-evolution/logisim-evolution/pull/3260) |
+| [Canal](https://github.com/alibaba/canal) | Default missing instance modes to Spring to prevent a startup crash with minimal configuration | [#5629](https://github.com/alibaba/canal/pull/5629) |
 | [last30days](https://github.com/mvanhorn/last30days-skill) | Clarify that YouTube transcript lookup requires an existing caption track | [#1644](https://github.com/mvanhorn/last30days-skill/pull/1644) |
 | [Floci](https://github.com/floci-io/floci) | Enforce the 1 MiB EventBridge PutEvents request limit before publishing entries | [#9428](https://github.com/floci-io/floci/pull/9428) |
 | [DBeaver](https://github.com/dbeaver/dbeaver) | Strip trailing NUL characters from Sybase column defaults before generating DDL | [#43001](https://github.com/dbeaver/dbeaver/pull/43001) |
@@ -72,7 +74,7 @@ I contribute bug fixes, integrations, and developer tooling improvements to open
 | :-- | :-- | :-- |
 | [Graphify](https://github.com/Graphify-Labs/graphify) | Fix call resolution through destructured CommonJS barrel requires; cherry-picked with authorship preserved and released in v0.9.105 | [#5104](https://github.com/Graphify-Labs/graphify/pull/5104) · [Accepted commit](https://github.com/Graphify-Labs/graphify/commit/bce80814d7983ec96b6c8fbd48838dc8740bf314) |
 
-Status checked on November 30, 2026. [All pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380+is%3Amerged)
+Status checked on December 3, 2026. [All pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380+is%3Amerged)
 
 ### When I'm not writing code
 
