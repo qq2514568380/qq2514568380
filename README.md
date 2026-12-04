@@ -43,7 +43,7 @@ Alongside my professional work I design, build, and ship my own products. I like
 
 I contribute bug fixes, integrations, and developer tooling improvements to open-source projects. Each link below points to the actual pull request.
 
-**18 merged pull requests across 12 projects**, plus a cherry-picked contribution to Graphify.
+**22 merged pull requests across 13 projects**, plus 3 accepted contributions from closed PRs.
 
 **Merged contributions**
 
@@ -65,8 +65,12 @@ I contribute bug fixes, integrations, and developer tooling improvements to open
 | [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | Preserve scheduled analysis results when a worker needs cleanup | [#2602](https://github.com/ZhuLinsen/daily_stock_analysis/pull/2602) |
 | [Plannotator](https://github.com/backnotprop/plannotator) | Hide automatic WSL mount shortcuts while keeping projects accessible | [#3480](https://github.com/backnotprop/plannotator/pull/3480) |
 | [Plannotator](https://github.com/backnotprop/plannotator) | Respect Codex provider authentication requirements in the Inbox | [#3530](https://github.com/backnotprop/plannotator/pull/3530) |
+| [Plannotator](https://github.com/backnotprop/plannotator) | Show computer names only when same-named projects need disambiguation | [#3532](https://github.com/backnotprop/plannotator/pull/3532) |
 | [neovis.js](https://github.com/neo4j-contrib/neovis.js) | Preserve null fields in serialized Neo4j records | [#393](https://github.com/neo4j-contrib/neovis.js/pull/393) |
 | [MiniMind](https://github.com/jingyaogong/minimind) | Keep PyArrow compatible with pinned NumPy 1.26 | [#949](https://github.com/jingyaogong/minimind/pull/949) |
+| [eladmin](https://github.com/elunez/eladmin) | Reject cyclic menu parent chains before recursive queries overflow | [#933](https://github.com/elunez/eladmin/pull/933) |
+| [eladmin](https://github.com/elunez/eladmin) | Decrypt RSA ciphertext block by block for long plaintexts | [#932](https://github.com/elunez/eladmin/pull/932) |
+| [eladmin](https://github.com/elunez/eladmin) | Handle missing User-Agent values in operation logging | [#931](https://github.com/elunez/eladmin/pull/931) |
 
 **Accepted contributions (cherry-picked)**
 
@@ -74,7 +78,14 @@ I contribute bug fixes, integrations, and developer tooling improvements to open
 | :-- | :-- | :-- |
 | [Graphify](https://github.com/Graphify-Labs/graphify) | Fix call resolution through destructured CommonJS barrel requires; cherry-picked with authorship preserved and released in v0.9.105 | [#5104](https://github.com/Graphify-Labs/graphify/pull/5104) · [Accepted commit](https://github.com/Graphify-Labs/graphify/commit/bce80814d7983ec96b6c8fbd48838dc8740bf314) |
 
-Status checked on December 3, 2026. [All pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380+is%3Amerged)
+**Accepted contributions from closed pull requests**
+
+| Project | Contribution | Closed pull request / adopted change |
+| :-- | :-- | :-- |
+| [App Store Compliance](https://github.com/mjmirza/app-store-compliance) | TMPDIR-based buffer-folder approach adopted in the maintainer's fix; credited in the changelog | [#2476](https://github.com/mjmirza/app-store-compliance/pull/2476) · [Adopted in #2477](https://github.com/mjmirza/app-store-compliance/pull/2477) |
+| [Plannotator](https://github.com/backnotprop/plannotator) | Tailnet URL support incorporated with co-author credit in the maintainer's follow-up | [#4040](https://github.com/backnotprop/plannotator/pull/4040) · [Merged #4479](https://github.com/backnotprop/plannotator/pull/4479) |
+
+Status checked on December 4, 2026. [All pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380+is%3Amerged)
 
 ### When I'm not writing code
 
