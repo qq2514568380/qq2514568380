@@ -43,12 +43,16 @@ Alongside my professional work I design, build, and ship my own products. I like
 
 I contribute bug fixes, integrations, and developer tooling improvements to open-source projects. Each link below points to the actual pull request.
 
-**29 merged pull requests across 17 projects**, plus 3 accepted contributions from closed PRs.
+**33 merged pull requests across 20 projects**, plus 3 accepted contributions from closed PRs.
 
 **Merged contributions**
 
 | Project | Contribution | Pull request |
 | :-- | :-- | :-- |
+| [DBeaver](https://github.com/dbeaver/dbeaver) | Add Copy to the context menu when text is selected in query results | [#43267](https://github.com/dbeaver/dbeaver/pull/43267) |
+| [MDN Web Docs](https://github.com/mdn/content) | Replace a broken font resource in the Web Fonts guide with working references | [#46794](https://github.com/mdn/content/pull/46794) |
+| [Netty](https://github.com/netty/netty) | Prevent duplicate native QUIC dependencies in the published HTTP/3 Maven POM | [#18696](https://github.com/netty/netty/pull/18696) |
+| [RxJava](https://github.com/ReactiveX/RxJava) | Preserve the final interval value when the producer is disposed | [#8487](https://github.com/ReactiveX/RxJava/pull/8487) |
 | [Effect](https://github.com/Effect-TS/effect) | Let keyboard typeahead focus disabled menu items so users can discover them | [#11522](https://github.com/Effect-TS/effect/pull/11522) |
 | [Effect](https://github.com/Effect-TS/effect) | Prevent WebKit resize observer loops when a height-limited popup flips position | [#11523](https://github.com/Effect-TS/effect/pull/11523) |
 | [Effect](https://github.com/Effect-TS/effect) | Keep Tab and Shift+Tab inside modal dialogs when focus starts on static content | [#11528](https://github.com/Effect-TS/effect/pull/11528) |
@@ -92,7 +96,7 @@ I contribute bug fixes, integrations, and developer tooling improvements to open
 | [App Store Compliance](https://github.com/mjmirza/app-store-compliance) | TMPDIR-based buffer-folder approach adopted in the maintainer's fix; credited in the changelog | [#2476](https://github.com/mjmirza/app-store-compliance/pull/2476) · [Adopted in #2477](https://github.com/mjmirza/app-store-compliance/pull/2477) |
 | [Plannotator](https://github.com/backnotprop/plannotator) | Tailnet URL support incorporated with co-author credit in the maintainer's follow-up | [#4040](https://github.com/backnotprop/plannotator/pull/4040) · [Merged #4479](https://github.com/backnotprop/plannotator/pull/4479) |
 
-Status checked on December 7, 2026. [All pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380+is%3Amerged)
+Status checked on December 8, 2026. [All pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380+is%3Amerged)
 
 ### When I'm not writing code
 
