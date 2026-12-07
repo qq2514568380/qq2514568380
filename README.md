@@ -45,58 +45,32 @@ I contribute bug fixes, integrations, and developer tooling improvements to open
 
 **33 merged pull requests across 20 projects**, plus 3 accepted contributions from closed PRs.
 
-**Merged contributions**
+| Project | GitHub stars | Contributions and pull requests |
+| :-- | --: | :-- |
+| [Graphify](https://github.com/Graphify-Labs/graphify) | 158,065 | [#5104](https://github.com/Graphify-Labs/graphify/pull/5104) · [Accepted commit](https://github.com/Graphify-Labs/graphify/commit/bce80814d7983ec96b6c8fbd48838dc8740bf314) — Fix call resolution through destructured CommonJS barrel requires; cherry-picked with authorship preserved and released in v0.9.105 _(cherry-picked from a closed PR)_ |
+| [last30days](https://github.com/mvanhorn/last30days-skill) | 81,772 | [#1644](https://github.com/mvanhorn/last30days-skill/pull/1644) — Clarify that YouTube transcript lookup requires an existing caption track<br>[#1499](https://github.com/mvanhorn/last30days-skill/pull/1499) — Explain missing X browser cookies in diagnostics<br>[#1500](https://github.com/mvanhorn/last30days-skill/pull/1500) — Report partial Reddit archive access when discovery fails |
+| [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 76,589 | [#2738](https://github.com/ZhuLinsen/daily_stock_analysis/pull/2738) — Store non-finite stock data as null so saved analysis remains valid JSON<br>[#2602](https://github.com/ZhuLinsen/daily_stock_analysis/pull/2602) — Preserve scheduled analysis results when a worker needs cleanup |
+| [MiniMind](https://github.com/jingyaogong/minimind) | 75,900 | [#949](https://github.com/jingyaogong/minimind/pull/949) — Keep PyArrow compatible with pinned NumPy 1.26 |
+| [DBeaver](https://github.com/dbeaver/dbeaver) | 52,639 | [#43267](https://github.com/dbeaver/dbeaver/pull/43267) — Add Copy to the context menu when text is selected in query results<br>[#43001](https://github.com/dbeaver/dbeaver/pull/43001) — Strip trailing NUL characters from Sybase column defaults before generating DDL<br>[#42999](https://github.com/dbeaver/dbeaver/pull/42999) — Avoid unnecessary SQL line-prefix scans when matching batch delimiters |
+| [RxJava](https://github.com/ReactiveX/RxJava) | 48,144 | [#8487](https://github.com/ReactiveX/RxJava/pull/8487) — Preserve the final interval value when the producer is disposed |
+| [Netty](https://github.com/netty/netty) | 35,072 | [#18696](https://github.com/netty/netty/pull/18696) — Prevent duplicate native QUIC dependencies in the published HTTP/3 Maven POM |
+| [Floci](https://github.com/floci-io/floci) | 32,382 | [#9428](https://github.com/floci-io/floci/pull/9428) — Enforce the 1 MiB EventBridge PutEvents request limit before publishing entries |
+| [FastGPT](https://github.com/labring/FastGPT) | 30,159 | [#8302](https://github.com/labring/FastGPT/pull/8302) — Expose creation time in the dataset list API, including for existing records |
+| [Canal](https://github.com/alibaba/canal) | 29,749 | [#5629](https://github.com/alibaba/canal/pull/5629) — Default missing instance modes to Spring to prevent a startup crash with minimal configuration |
+| [eladmin](https://github.com/elunez/eladmin) | 21,882 | [#933](https://github.com/elunez/eladmin/pull/933) — Reject cyclic menu parent chains before recursive queries overflow<br>[#932](https://github.com/elunez/eladmin/pull/932) — Decrypt RSA ciphertext block by block for long plaintexts<br>[#931](https://github.com/elunez/eladmin/pull/931) — Handle missing User-Agent values in operation logging |
+| [Effect](https://github.com/Effect-TS/effect) | 17,875 | [#11522](https://github.com/Effect-TS/effect/pull/11522) — Let keyboard typeahead focus disabled menu items so users can discover them<br>[#11523](https://github.com/Effect-TS/effect/pull/11523) — Prevent WebKit resize observer loops when a height-limited popup flips position<br>[#11528](https://github.com/Effect-TS/effect/pull/11528) — Keep Tab and Shift+Tab inside modal dialogs when focus starts on static content |
+| [Plannotator](https://github.com/backnotprop/plannotator) | 16,814 | [#4039](https://github.com/backnotprop/plannotator/pull/4039) — Prevent Call Flow timeouts in large repositories by limiting analysis to changed files when the full scope exceeds the budget<br>[#3480](https://github.com/backnotprop/plannotator/pull/3480) — Hide automatic WSL mount shortcuts while keeping projects accessible<br>[#3530](https://github.com/backnotprop/plannotator/pull/3530) — Respect Codex provider authentication requirements in the Inbox<br>[#3532](https://github.com/backnotprop/plannotator/pull/3532) — Show computer names only when same-named projects need disambiguation<br>[#4040](https://github.com/backnotprop/plannotator/pull/4040) · [Merged #4479](https://github.com/backnotprop/plannotator/pull/4479) — Tailnet URL support incorporated with co-author credit in the maintainer's follow-up _(adopted from a closed PR)_ |
+| [Semantica](https://github.com/semantica-agi/semantica) | 14,974 | [#2233](https://github.com/semantica-agi/semantica/pull/2233) — Preserve entities and relationships during Agno ingestion<br>[#2234](https://github.com/semantica-agi/semantica/pull/2234) — Instantiate rule conclusions using matched variable bindings |
+| [App Store Compliance](https://github.com/mjmirza/app-store-compliance) | 11,416 | [#2476](https://github.com/mjmirza/app-store-compliance/pull/2476) · [Adopted in #2477](https://github.com/mjmirza/app-store-compliance/pull/2477) — TMPDIR-based buffer-folder approach adopted in the maintainer's fix; credited in the changelog _(adopted from a closed PR)_ |
+| [MDN Web Docs](https://github.com/mdn/content) | 11,187 | [#46794](https://github.com/mdn/content/pull/46794) — Replace a broken font resource in the Web Fonts guide with working references |
+| [Logisim-evolution](https://github.com/logisim-evolution/logisim-evolution) | 8,016 | [#3260](https://github.com/logisim-evolution/logisim-evolution/pull/3260) — Preserve the geometry of non-circular arcs in SVG exports by using the ellipse rotation |
+| [Apache HertzBeat](https://github.com/apache/hertzbeat) | 7,492 | [#4566](https://github.com/apache/hertzbeat/pull/4566) — Split WeCom Markdown alerts into UTF-8 messages within the webhook size limit |
+| [EdgeEver](https://github.com/tianma-if/edgeever) | 4,112 | [#975](https://github.com/tianma-if/edgeever/pull/975) — Keep saved X post titles within the API's 160-character limit |
+| [neovis.js](https://github.com/neo4j-contrib/neovis.js) | 1,793 | [#393](https://github.com/neo4j-contrib/neovis.js/pull/393) — Preserve null fields in serialized Neo4j records |
+| [Apache HttpComponents Client](https://github.com/apache/httpcomponents-client) | 1,537 | [#3339](https://github.com/apache/httpcomponents-client/pull/3339) — Close input and output selectors when a classic Unix-domain socket closes |
+| [Dify Official Plugins](https://github.com/langgenius/dify-official-plugins) | 642 | [#4236](https://github.com/langgenius/dify-official-plugins/pull/4236) — Advertise structured-output support for OpenRouter JSON-schema models |
 
-| Project | Contribution | Pull request |
-| :-- | :-- | :-- |
-| [DBeaver](https://github.com/dbeaver/dbeaver) | Add Copy to the context menu when text is selected in query results | [#43267](https://github.com/dbeaver/dbeaver/pull/43267) |
-| [MDN Web Docs](https://github.com/mdn/content) | Replace a broken font resource in the Web Fonts guide with working references | [#46794](https://github.com/mdn/content/pull/46794) |
-| [Netty](https://github.com/netty/netty) | Prevent duplicate native QUIC dependencies in the published HTTP/3 Maven POM | [#18696](https://github.com/netty/netty/pull/18696) |
-| [RxJava](https://github.com/ReactiveX/RxJava) | Preserve the final interval value when the producer is disposed | [#8487](https://github.com/ReactiveX/RxJava/pull/8487) |
-| [Effect](https://github.com/Effect-TS/effect) | Let keyboard typeahead focus disabled menu items so users can discover them | [#11522](https://github.com/Effect-TS/effect/pull/11522) |
-| [Effect](https://github.com/Effect-TS/effect) | Prevent WebKit resize observer loops when a height-limited popup flips position | [#11523](https://github.com/Effect-TS/effect/pull/11523) |
-| [Effect](https://github.com/Effect-TS/effect) | Keep Tab and Shift+Tab inside modal dialogs when focus starts on static content | [#11528](https://github.com/Effect-TS/effect/pull/11528) |
-| [Apache HertzBeat](https://github.com/apache/hertzbeat) | Split WeCom Markdown alerts into UTF-8 messages within the webhook size limit | [#4566](https://github.com/apache/hertzbeat/pull/4566) |
-| [Apache HttpComponents Client](https://github.com/apache/httpcomponents-client) | Close input and output selectors when a classic Unix-domain socket closes | [#3339](https://github.com/apache/httpcomponents-client/pull/3339) |
-| [EdgeEver](https://github.com/tianma-if/edgeever) | Keep saved X post titles within the API's 160-character limit | [#975](https://github.com/tianma-if/edgeever/pull/975) |
-| [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | Store non-finite stock data as null so saved analysis remains valid JSON | [#2738](https://github.com/ZhuLinsen/daily_stock_analysis/pull/2738) |
-| [Logisim-evolution](https://github.com/logisim-evolution/logisim-evolution) | Preserve the geometry of non-circular arcs in SVG exports by using the ellipse rotation | [#3260](https://github.com/logisim-evolution/logisim-evolution/pull/3260) |
-| [Canal](https://github.com/alibaba/canal) | Default missing instance modes to Spring to prevent a startup crash with minimal configuration | [#5629](https://github.com/alibaba/canal/pull/5629) |
-| [last30days](https://github.com/mvanhorn/last30days-skill) | Clarify that YouTube transcript lookup requires an existing caption track | [#1644](https://github.com/mvanhorn/last30days-skill/pull/1644) |
-| [Floci](https://github.com/floci-io/floci) | Enforce the 1 MiB EventBridge PutEvents request limit before publishing entries | [#9428](https://github.com/floci-io/floci/pull/9428) |
-| [DBeaver](https://github.com/dbeaver/dbeaver) | Strip trailing NUL characters from Sybase column defaults before generating DDL | [#43001](https://github.com/dbeaver/dbeaver/pull/43001) |
-| [FastGPT](https://github.com/labring/FastGPT) | Expose creation time in the dataset list API, including for existing records | [#8302](https://github.com/labring/FastGPT/pull/8302) |
-| [DBeaver](https://github.com/dbeaver/dbeaver) | Avoid unnecessary SQL line-prefix scans when matching batch delimiters | [#42999](https://github.com/dbeaver/dbeaver/pull/42999) |
-| [Plannotator](https://github.com/backnotprop/plannotator) | Prevent Call Flow timeouts in large repositories by limiting analysis to changed files when the full scope exceeds the budget | [#4039](https://github.com/backnotprop/plannotator/pull/4039) |
-| [Semantica](https://github.com/semantica-agi/semantica) | Preserve entities and relationships during Agno ingestion | [#2233](https://github.com/semantica-agi/semantica/pull/2233) |
-| [Semantica](https://github.com/semantica-agi/semantica) | Instantiate rule conclusions using matched variable bindings | [#2234](https://github.com/semantica-agi/semantica/pull/2234) |
-| [Dify Official Plugins](https://github.com/langgenius/dify-official-plugins) | Advertise structured-output support for OpenRouter JSON-schema models | [#4236](https://github.com/langgenius/dify-official-plugins/pull/4236) |
-| [last30days](https://github.com/mvanhorn/last30days-skill) | Explain missing X browser cookies in diagnostics | [#1499](https://github.com/mvanhorn/last30days-skill/pull/1499) |
-| [last30days](https://github.com/mvanhorn/last30days-skill) | Report partial Reddit archive access when discovery fails | [#1500](https://github.com/mvanhorn/last30days-skill/pull/1500) |
-| [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | Preserve scheduled analysis results when a worker needs cleanup | [#2602](https://github.com/ZhuLinsen/daily_stock_analysis/pull/2602) |
-| [Plannotator](https://github.com/backnotprop/plannotator) | Hide automatic WSL mount shortcuts while keeping projects accessible | [#3480](https://github.com/backnotprop/plannotator/pull/3480) |
-| [Plannotator](https://github.com/backnotprop/plannotator) | Respect Codex provider authentication requirements in the Inbox | [#3530](https://github.com/backnotprop/plannotator/pull/3530) |
-| [Plannotator](https://github.com/backnotprop/plannotator) | Show computer names only when same-named projects need disambiguation | [#3532](https://github.com/backnotprop/plannotator/pull/3532) |
-| [neovis.js](https://github.com/neo4j-contrib/neovis.js) | Preserve null fields in serialized Neo4j records | [#393](https://github.com/neo4j-contrib/neovis.js/pull/393) |
-| [MiniMind](https://github.com/jingyaogong/minimind) | Keep PyArrow compatible with pinned NumPy 1.26 | [#949](https://github.com/jingyaogong/minimind/pull/949) |
-| [eladmin](https://github.com/elunez/eladmin) | Reject cyclic menu parent chains before recursive queries overflow | [#933](https://github.com/elunez/eladmin/pull/933) |
-| [eladmin](https://github.com/elunez/eladmin) | Decrypt RSA ciphertext block by block for long plaintexts | [#932](https://github.com/elunez/eladmin/pull/932) |
-| [eladmin](https://github.com/elunez/eladmin) | Handle missing User-Agent values in operation logging | [#931](https://github.com/elunez/eladmin/pull/931) |
-
-**Accepted contributions (cherry-picked)**
-
-| Project | Contribution | Pull request / accepted commit |
-| :-- | :-- | :-- |
-| [Graphify](https://github.com/Graphify-Labs/graphify) | Fix call resolution through destructured CommonJS barrel requires; cherry-picked with authorship preserved and released in v0.9.105 | [#5104](https://github.com/Graphify-Labs/graphify/pull/5104) · [Accepted commit](https://github.com/Graphify-Labs/graphify/commit/bce80814d7983ec96b6c8fbd48838dc8740bf314) |
-
-**Accepted contributions from closed pull requests**
-
-| Project | Contribution | Closed pull request / adopted change |
-| :-- | :-- | :-- |
-| [App Store Compliance](https://github.com/mjmirza/app-store-compliance) | TMPDIR-based buffer-folder approach adopted in the maintainer's fix; credited in the changelog | [#2476](https://github.com/mjmirza/app-store-compliance/pull/2476) · [Adopted in #2477](https://github.com/mjmirza/app-store-compliance/pull/2477) |
-| [Plannotator](https://github.com/backnotprop/plannotator) | Tailnet URL support incorporated with co-author credit in the maintainer's follow-up | [#4040](https://github.com/backnotprop/plannotator/pull/4040) · [Merged #4479](https://github.com/backnotprop/plannotator/pull/4479) |
-
-Status checked on December 8, 2026. [All pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380+is%3Amerged)
+PR status and GitHub stars checked on December 8, 2026. [All pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380+is%3Amerged)
 
 ### When I'm not writing code
 
