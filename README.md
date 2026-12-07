@@ -79,3 +79,5 @@ PR status and GitHub stars checked on December 8, 2026. [All pull requests](http
 ### Elsewhere
 
 The best way to reach me is here on GitHub — open an issue or start a discussion in one of my repositories.
+
+**Email** [qq18748431955@gmail.com](mailto:qq18748431955@gmail.com)
