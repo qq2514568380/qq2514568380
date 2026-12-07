@@ -43,12 +43,19 @@ Alongside my professional work I design, build, and ship my own products. I like
 
 I contribute bug fixes, integrations, and developer tooling improvements to open-source projects. Each link below points to the actual pull request.
 
-**22 merged pull requests across 13 projects**, plus 3 accepted contributions from closed PRs.
+**29 merged pull requests across 17 projects**, plus 3 accepted contributions from closed PRs.
 
 **Merged contributions**
 
 | Project | Contribution | Pull request |
 | :-- | :-- | :-- |
+| [Effect](https://github.com/Effect-TS/effect) | Let keyboard typeahead focus disabled menu items so users can discover them | [#11522](https://github.com/Effect-TS/effect/pull/11522) |
+| [Effect](https://github.com/Effect-TS/effect) | Prevent WebKit resize observer loops when a height-limited popup flips position | [#11523](https://github.com/Effect-TS/effect/pull/11523) |
+| [Effect](https://github.com/Effect-TS/effect) | Keep Tab and Shift+Tab inside modal dialogs when focus starts on static content | [#11528](https://github.com/Effect-TS/effect/pull/11528) |
+| [Apache HertzBeat](https://github.com/apache/hertzbeat) | Split WeCom Markdown alerts into UTF-8 messages within the webhook size limit | [#4566](https://github.com/apache/hertzbeat/pull/4566) |
+| [Apache HttpComponents Client](https://github.com/apache/httpcomponents-client) | Close input and output selectors when a classic Unix-domain socket closes | [#3339](https://github.com/apache/httpcomponents-client/pull/3339) |
+| [EdgeEver](https://github.com/tianma-if/edgeever) | Keep saved X post titles within the API's 160-character limit | [#975](https://github.com/tianma-if/edgeever/pull/975) |
+| [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | Store non-finite stock data as null so saved analysis remains valid JSON | [#2738](https://github.com/ZhuLinsen/daily_stock_analysis/pull/2738) |
 | [Logisim-evolution](https://github.com/logisim-evolution/logisim-evolution) | Preserve the geometry of non-circular arcs in SVG exports by using the ellipse rotation | [#3260](https://github.com/logisim-evolution/logisim-evolution/pull/3260) |
 | [Canal](https://github.com/alibaba/canal) | Default missing instance modes to Spring to prevent a startup crash with minimal configuration | [#5629](https://github.com/alibaba/canal/pull/5629) |
 | [last30days](https://github.com/mvanhorn/last30days-skill) | Clarify that YouTube transcript lookup requires an existing caption track | [#1644](https://github.com/mvanhorn/last30days-skill/pull/1644) |
@@ -85,7 +92,7 @@ I contribute bug fixes, integrations, and developer tooling improvements to open
 | [App Store Compliance](https://github.com/mjmirza/app-store-compliance) | TMPDIR-based buffer-folder approach adopted in the maintainer's fix; credited in the changelog | [#2476](https://github.com/mjmirza/app-store-compliance/pull/2476) · [Adopted in #2477](https://github.com/mjmirza/app-store-compliance/pull/2477) |
 | [Plannotator](https://github.com/backnotprop/plannotator) | Tailnet URL support incorporated with co-author credit in the maintainer's follow-up | [#4040](https://github.com/backnotprop/plannotator/pull/4040) · [Merged #4479](https://github.com/backnotprop/plannotator/pull/4479) |
 
-Status checked on December 4, 2026. [All pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380+is%3Amerged)
+Status checked on December 7, 2026. [All pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380+is%3Amerged)
 
 ### When I'm not writing code
 
