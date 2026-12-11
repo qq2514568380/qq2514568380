@@ -43,18 +43,19 @@ Alongside my professional work I design, build, and ship my own products. I like
 
 I contribute bug fixes, integrations, and developer tooling improvements to open-source projects. Each link below points to the actual pull request.
 
-**38 merged pull requests across 22 projects**, plus 3 accepted contributions from closed PRs.
+**40 merged pull requests across 23 projects**, plus 3 accepted contributions from closed PRs.
 
 | Project | GitHub stars | Contributions and pull requests |
 | :-- | --: | :-- |
 | [Graphify](https://github.com/Graphify-Labs/graphify) | **160k** | [#5104](https://github.com/Graphify-Labs/graphify/pull/5104) · [Accepted commit](https://github.com/Graphify-Labs/graphify/commit/bce80814d7983ec96b6c8fbd48838dc8740bf314) — Fix call resolution through destructured CommonJS barrel requires; cherry-picked with authorship preserved and released in v0.9.105 _(cherry-picked from a closed PR)_ |
 | [last30days](https://github.com/mvanhorn/last30days-skill) | **83k** | [#1644](https://github.com/mvanhorn/last30days-skill/pull/1644) — Clarify that YouTube transcript lookup requires an existing caption track<br>[#1499](https://github.com/mvanhorn/last30days-skill/pull/1499) — Explain missing X browser cookies in diagnostics<br>[#1500](https://github.com/mvanhorn/last30days-skill/pull/1500) — Report partial Reddit archive access when discovery fails |
 | [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | **77k** | [#2738](https://github.com/ZhuLinsen/daily_stock_analysis/pull/2738) — Store non-finite stock data as null so saved analysis remains valid JSON<br>[#2602](https://github.com/ZhuLinsen/daily_stock_analysis/pull/2602) — Preserve scheduled analysis results when a worker needs cleanup |
-| [MiniMind](https://github.com/jingyaogong/minimind) | **76k** | [#949](https://github.com/jingyaogong/minimind/pull/949) — Keep PyArrow compatible with pinned NumPy 1.26 |
+| [MiniMind](https://github.com/jingyaogong/minimind) | **77k** | [#949](https://github.com/jingyaogong/minimind/pull/949) — Keep PyArrow compatible with pinned NumPy 1.26 |
 | [DBeaver](https://github.com/dbeaver/dbeaver) | **53k** | [#43267](https://github.com/dbeaver/dbeaver/pull/43267) — Add Copy to the context menu when text is selected in query results<br>[#43001](https://github.com/dbeaver/dbeaver/pull/43001) — Strip trailing NUL characters from Sybase column defaults before generating DDL<br>[#42999](https://github.com/dbeaver/dbeaver/pull/42999) — Avoid unnecessary SQL line-prefix scans when matching batch delimiters |
 | [RxJava](https://github.com/ReactiveX/RxJava) | **48k** | [#8487](https://github.com/ReactiveX/RxJava/pull/8487) — Preserve the final interval value when the producer is disposed |
 | [Netty](https://github.com/netty/netty) | **35k** | [#18696](https://github.com/netty/netty/pull/18696) — Prevent duplicate native QUIC dependencies in the published HTTP/3 Maven POM |
-| [Floci](https://github.com/floci-io/floci) | **32k** | [#9428](https://github.com/floci-io/floci/pull/9428) — Enforce the 1 MiB EventBridge PutEvents request limit before publishing entries |
+| [Floci](https://github.com/floci-io/floci) | **32k** | [#9429](https://github.com/floci-io/floci/pull/9429) — Validate local IAM users and roles before storing KMS key policies<br>[#9428](https://github.com/floci-io/floci/pull/9428) — Enforce the 1 MiB EventBridge PutEvents request limit before publishing entries |
+| [Serena](https://github.com/oraios/serena) | **32k** | [#2318](https://github.com/oraios/serena/pull/2318) — Skip directories named `.astro` during source discovery so the language server only opens files |
 | [FastGPT](https://github.com/labring/FastGPT) | **30k** | [#8302](https://github.com/labring/FastGPT/pull/8302) — Expose creation time in the dataset list API, including for existing records |
 | [Canal](https://github.com/alibaba/canal) | **30k** | [#5629](https://github.com/alibaba/canal/pull/5629) — Default missing instance modes to Spring to prevent a startup crash with minimal configuration |
 | [eladmin](https://github.com/elunez/eladmin) | **22k** | [#933](https://github.com/elunez/eladmin/pull/933) — Reject cyclic menu parent chains before recursive queries overflow<br>[#932](https://github.com/elunez/eladmin/pull/932) — Decrypt RSA ciphertext block by block for long plaintexts<br>[#931](https://github.com/elunez/eladmin/pull/931) — Handle missing User-Agent values in operation logging |
