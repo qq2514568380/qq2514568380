@@ -23,6 +23,8 @@ Most of my work sits between two worlds: **engineering models** that describe ho
 
 - **MBSE tooling** — SysML-based modeling, requirements-to-architecture traceability, and workflows that make models useful beyond the diagram.
 - **Industrial digital platforms** — data pipelines and integration layers that connect engineering, manufacturing, and operations.
+- **AI application platforms** — I helped build an internal platform similar to Dify for creating LLM-powered applications and orchestrating workflows.
+- **AI agent harnesses** — I built the software that connects models to tools and manages context across multi-step tasks.
 - **Product engineering** — shipping full-stack applications end to end, usually Java or Python on the server and React on the front end.
 
 ### Toolbox
