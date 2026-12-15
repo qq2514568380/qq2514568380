@@ -66,7 +66,7 @@ I contribute bug fixes, integrations, and developer tooling improvements to open
 | [App Store Compliance](https://github.com/mjmirza/app-store-compliance) | **12k** | [#2476](https://github.com/mjmirza/app-store-compliance/pull/2476) · [Adopted in #2477](https://github.com/mjmirza/app-store-compliance/pull/2477) — TMPDIR-based buffer-folder approach adopted in the maintainer's fix; credited in the changelog _(adopted from a closed PR)_ |
 | [MDN Web Docs](https://github.com/mdn/content) | **11k** | [#46794](https://github.com/mdn/content/pull/46794) — Replace a broken font resource in the Web Fonts guide with working references |
 | [Logisim-evolution](https://github.com/logisim-evolution/logisim-evolution) | **8k** | [#3260](https://github.com/logisim-evolution/logisim-evolution/pull/3260) — Preserve the geometry of non-circular arcs in SVG exports by using the ellipse rotation |
-| [Apache HertzBeat](https://github.com/apache/hertzbeat) | **7k** | [#4566](https://github.com/apache/hertzbeat/pull/4566) — Split WeCom Markdown alerts into UTF-8 messages within the webhook size limit |
+| [Apache HertzBeat](https://github.com/apache/hertzbeat) | **8k** | [#4566](https://github.com/apache/hertzbeat/pull/4566) — Split WeCom Markdown alerts into UTF-8 messages within the webhook size limit |
 | [Pylint](https://github.com/pylint-dev/pylint) | **6k** | [#11934](https://github.com/pylint-dev/pylint/pull/11934) — Handle Astroid inference failures when checking protocol methods |
 | [EdgeEver](https://github.com/tianma-if/edgeever) | **4k** | [#975](https://github.com/tianma-if/edgeever/pull/975) — Keep saved X post titles within the API's 160-character limit |
 | [neovis.js](https://github.com/neo4j-contrib/neovis.js) | **2k** | [#393](https://github.com/neo4j-contrib/neovis.js/pull/393) — Preserve null fields in serialized Neo4j records |
@@ -74,7 +74,7 @@ I contribute bug fixes, integrations, and developer tooling improvements to open
 | [Dify Official Plugins](https://github.com/langgenius/dify-official-plugins) | **644** | [#4236](https://github.com/langgenius/dify-official-plugins/pull/4236) — Advertise structured-output support for OpenRouter JSON-schema models |
 | [League Profile Tool](https://github.com/lenny-ts/league_profile_tool) | **42** | [#1052](https://github.com/lenny-ts/league_profile_tool/pull/1052) — Keep friend selections in sync when refreshing or disconnecting<br>[#1051](https://github.com/lenny-ts/league_profile_tool/pull/1051) — Keep preset saves and deletions working after a write failure<br>[#1050](https://github.com/lenny-ts/league_profile_tool/pull/1050) — Clear stale custom backgrounds when switching to Riot backgrounds |
 
-PR status and GitHub stars checked on December 14, 2026. [All pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380+is%3Amerged)
+PR status and GitHub stars checked on December 15, 2026. [All pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380+is%3Amerged)
 
 ### When I'm not writing code
 
