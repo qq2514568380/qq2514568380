@@ -49,9 +49,9 @@ I contribute bug fixes, integrations, and developer tooling improvements to open
 
 | Project | GitHub stars | Contributions and pull requests |
 | :-- | --: | :-- |
-| [ECC](https://github.com/affaan-m/ECC) | **327k** | [#4197](https://github.com/affaan-m/ECC/pull/4197) · [Merged #4307](https://github.com/affaan-m/ECC/pull/4307) — Preserve completed searches when a later batch is unresolved _(adopted from a closed PR)_ |
+| [ECC](https://github.com/affaan-m/ECC) | **328k** | [#4197](https://github.com/affaan-m/ECC/pull/4197) · [Merged #4307](https://github.com/affaan-m/ECC/pull/4307) — Preserve completed searches when a later batch is unresolved _(adopted from a closed PR)_ |
 | [Graphify](https://github.com/Graphify-Labs/graphify) | **164k** | [#5104](https://github.com/Graphify-Labs/graphify/pull/5104) · [Accepted commit](https://github.com/Graphify-Labs/graphify/commit/bce80814d7983ec96b6c8fbd48838dc8740bf314) — Fix call resolution through destructured CommonJS barrel requires; cherry-picked with authorship preserved and released in v0.9.105 _(cherry-picked from a closed PR)_ |
-| [gstack](https://github.com/garrytan/gstack) | **145k** | [#5520](https://github.com/garrytan/gstack/pull/5520) · [Merged #5617](https://github.com/garrytan/gstack/pull/5617) — Proposed a launch check for the PDF tool. The maintainer independently implemented the fix and credited the contribution in the PR and changelog. |
+| [gstack](https://github.com/garrytan/gstack) | **146k** | [#5520](https://github.com/garrytan/gstack/pull/5520) · [Merged #5617](https://github.com/garrytan/gstack/pull/5617) — Proposed a launch check for the PDF tool. The maintainer independently implemented the fix and credited the contribution in the PR and changelog. |
 | [last30days](https://github.com/mvanhorn/last30days-skill) | **87k** | [#1644](https://github.com/mvanhorn/last30days-skill/pull/1644) — Clarify that YouTube transcript lookup requires an existing caption track<br>[#1499](https://github.com/mvanhorn/last30days-skill/pull/1499) — Explain missing X browser cookies in diagnostics<br>[#1500](https://github.com/mvanhorn/last30days-skill/pull/1500) — Report partial Reddit archive access when discovery fails |
 | [Unsloth](https://github.com/unslothai/unsloth) | **85k** | [#23845](https://github.com/unslothai/unsloth/pull/23845) — Add a Fahrenheit option for hardware temperatures in Unsloth Studio |
 | [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | **79k** | [#2738](https://github.com/ZhuLinsen/daily_stock_analysis/pull/2738) — Store non-finite stock data as null so saved analysis remains valid JSON<br>[#2602](https://github.com/ZhuLinsen/daily_stock_analysis/pull/2602) — Preserve scheduled analysis results when a worker needs cleanup |
@@ -76,11 +76,11 @@ I contribute bug fixes, integrations, and developer tooling improvements to open
 | [EdgeEver](https://github.com/tianma-if/edgeever) | **5k** | [#975](https://github.com/tianma-if/edgeever/pull/975) — Keep saved X post titles within the API's 160-character limit |
 | [neovis.js](https://github.com/neo4j-contrib/neovis.js) | **2k** | [#393](https://github.com/neo4j-contrib/neovis.js/pull/393) — Preserve null fields in serialized Neo4j records |
 | [Apache HttpComponents Client](https://github.com/apache/httpcomponents-client) | **2k** | [#3339](https://github.com/apache/httpcomponents-client/pull/3339) — Close input and output selectors when a classic Unix-domain socket closes |
-| [Dify Official Plugins](https://github.com/langgenius/dify-official-plugins) | **645** | [#4236](https://github.com/langgenius/dify-official-plugins/pull/4236) — Advertise structured-output support for OpenRouter JSON-schema models |
+| [Dify Official Plugins](https://github.com/langgenius/dify-official-plugins) | **646** | [#4236](https://github.com/langgenius/dify-official-plugins/pull/4236) — Advertise structured-output support for OpenRouter JSON-schema models |
 | [League Profile Tool](https://github.com/lenny-ts/league_profile_tool) | **42** | [#1052](https://github.com/lenny-ts/league_profile_tool/pull/1052) — Keep friend selections in sync when refreshing or disconnecting<br>[#1051](https://github.com/lenny-ts/league_profile_tool/pull/1051) — Keep preset saves and deletions working after a write failure<br>[#1050](https://github.com/lenny-ts/league_profile_tool/pull/1050) — Clear stale custom backgrounds when switching to Riot backgrounds |
 | [Floci Core](https://github.com/floci-io/floci-core) | **2** | [#5](https://github.com/floci-io/floci-core/pull/5) — Handle failed writes and write-ahead log deletions _(partial contribution credited by the maintainer)_ |
 
-PR status and GitHub stars checked on December 23, 2026. [All pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380+is%3Amerged)
+PR status and GitHub stars checked on December 24, 2026. [All pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqq2514568380+is%3Amerged)
 
 ### When I'm not writing code
 
